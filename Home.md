@@ -130,7 +130,7 @@ The User-Agent request header is a string that lets servers and network peers id
 
 
 
-## Program.cs
+### Program.cs
 ```
 var url = "http://webcode.me/ua.php";
 
@@ -145,7 +145,7 @@ The example sets a User-Agent header for its GET request. The requested resource
 ## C# HttpClient HttpRequestMessage
 The HttpRequestMessage represents a request message.
 
-## Program.cs
+### Program.cs
 ```
 var url = "http://webcode.me";
 
@@ -174,7 +174,7 @@ We read the content of the response with ReadAsStringAsync.
 ## C# HttpClient query strings
 Query string is a part of the URL which is used to add some data to the request for the resource. It is often a sequence of key/value pairs. It follows the path and starts with the ? character.
 
-## Program.cs
+### Program.cs
 ```
 var u = "http://webcode.me/qs.php";
 
@@ -197,7 +197,7 @@ $ dotnet run
 ## C# HttpClient multiple async requests
 In the following example, we generate multiple asynchronous GET requests.
 
-## Program.cs
+### Program.cs
 ```
 using System.Text.RegularExpressions;
 
@@ -265,7 +265,7 @@ $ dotnet add package Newtonsoft.Json
 ```
 We need to add the Newtonsoft.Json package to process JSON data.
 
-## Program.cs
+### Program.cs
 ```
 using System.Text;
 using Newtonsoft.Json;
@@ -326,7 +326,7 @@ $ dotnet run
 ## C# HttpClient JSON request
 JSON (JavaScript Object Notation) is a lightweight data-interchange format. This format is easy for humans to read and write and for machines to parse and generate. It is a less verbose and more readable alternative to XML. The official Internet media type for JSON is application/json.
 
-## Program.cs
+### Program.cs
 ```
 using System.Net.Http.Headers;
 using Newtonsoft.Json;
@@ -372,7 +372,7 @@ We transform the JSON response into a list of Contributor objects with the JsonC
 ## C# HttpClient POST form data
 POST requests are often sent via a post form. The type of the body of the request is indicated by the Content-Type header. The FormUrlEncodedContent is a container for name/value tuples encoded using application/x-www-form-urlencoded MIME type.
 
-## Program.cs
+### Program.cs
 ```
 var url = "https://httpbin.org/post";
 
@@ -414,7 +414,7 @@ $ dotnet run
 ## C# HttpClient proxy
 A proxy is an intermediary between a client requesting a resource and the server providing that resource.
 
-## Program.cs
+### Program.cs
 ```
 using System.Net;
 
