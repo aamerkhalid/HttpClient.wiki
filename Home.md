@@ -142,7 +142,7 @@ Console.WriteLine(res);
 ```
 The example sets a User-Agent header for its GET request. The requested resource simply returns the client's User-Agent string.
 
-C# HttpClient HttpRequestMessage
+## C# HttpClient HttpRequestMessage
 The HttpRequestMessage represents a request message.
 
 ## Program.cs
